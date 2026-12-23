@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Runtime data
+backend/permissions.json
+backend/execution_logs.jsonl
+backend/approval_decisions.jsonl
+permissions.json
+execution_logs.jsonl
+approval_decisions.jsonl
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Editors
+.vscode/
+.idea/
+
